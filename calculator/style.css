@@ -1,0 +1,53 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-color: #ecf0f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+    flex-flow: row wrap;
+    width: 37vw;
+    justify-content: center;
+    align-items: center;
+    border-radius: 24px;
+    background-color: #ecf0f3;
+    gap: 10px;
+    padding: 20px 16px;
+    box-shadow: inset 5px 5px 12px #ffffff,
+                      5px 5px 12px rgba(0, 0, 0,.16);
+}
+input{
+    width: 32vw;
+    height: 7vw;
+    text-align: right;
+    font-size: 5vh;
+    border-radius: 15px;
+    margin: 15px;
+    border: none;
+    background-color: #ecf0f3;
+    box-shadow: inset -5px -5px 12px #ffffff,
+                inset 5px 5px 12px rgba(0, 0, 0, 0.16);
+}
+button{
+    font-size: 4vh;
+    width: 7.4vw;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    border: none;
+    box-shadow: inset 5px 5px 12px #ffffff,
+                      5px 5px 12px rgb(0, 0, 0, 0.16);
+}
+.equal{
+    width: 15.4vw;
+    height: 8vh;
+}
